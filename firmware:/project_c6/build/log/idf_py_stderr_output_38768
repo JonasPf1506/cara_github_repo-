@@ -1,0 +1,9 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/jonaspfeifhofer/.espressif/python_env/idf5.5_py3.12_env/bin/python -DESP_PLATFORM=1 -DIDF_TARGET=esp32c6 -DCCACHE_ENABLE=0 /Users/jonaspfeifhofer/Documents/VS_Code/cara_github_repo:/firmware:/project_c6
+CMake Error at /Users/jonaspfeifhofer/esp-idf/tools/cmake/project.cmake:472 (message):
+  Directory specified in EXTRA_COMPONENT_DIRS doesn't exist:
+  /Users/jonaspfeifhofer/Documents/VS_Code/cara_github_repo:/firmware:/components
+Call Stack (most recent call first):
+  /Users/jonaspfeifhofer/esp-idf/tools/cmake/project.cmake:574 (__project_init)
+  CMakeLists.txt:7 (project)
+
+

@@ -1,0 +1,12 @@
+# ESP-IDF spezifisch
+sdkconfig
+build/
+components/espressif__esp-aws-iot/  # Falls du Espressif Managed Components nutzt
+
+# Python spezifisch
+__pycache__/
+*.py[cod]
+
+# Betriebssystem spezifisch
+.DS_Store (Mac)
+Thumbs.db (Windows)

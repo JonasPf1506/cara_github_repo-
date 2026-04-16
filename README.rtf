@@ -1,0 +1,27 @@
+# CARA - Carrera Auto-Telemetrie
+
+## Projektbeschreibung
+Dieses Projekt implementiert ein Telemetrie-System für Carrera Digital 132 Autos, das auf zwei ESP32-Chips (C6 und C3) basiert. Es nutzt einen PAW3389 optischen Sensor, einen ADXL345 Beschleunigungssensor und einen DRV8871 Motortreiber.
+
+## Software-Architektur
+Die Software ist in zwei eigenständige ESP-IDF Projekte aufgeteilt, die auf gemeinsam genutzte Sensortreiber in `firmware/components/` zugreifen.
+
+- `project_c6`: Hauptsteuerung, Sensorik, Telemetrie, MQTT
+- `project_c3`: (Erweiterungen)
+
+## Installation & Bauen
+Die beiden Projekte müssen separat geflasht werden. Die Installationsanleitung für ESP-IDF findest du [hier](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c6/get-started/index.html).
+
+### 1. ESP32-C6 Flashen
+1. Öffne ein Terminal und aktiviere die ESP-IDF Umgebung.
+2. Navigiere in den Ordner `project_c6`.
+3. Setze das Target: `idf.py set-target esp32c6`
+4. Baue und flashe das Projekt: `idf.py flash monitor`
+
+### 2. ESP32-C3 Flashen
+1. Navigiere in den Ordner `project_c3`.
+2. Setze das Target: `idf.py set-target esp32c3`
+3. Baue und flashe das Projekt: `idf.py flash monitor`
+
+## Lizenz
+Dieses Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert.
